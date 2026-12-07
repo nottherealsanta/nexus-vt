@@ -5,6 +5,7 @@ edition = "2024"
 rust-version = "1.97"
 description = "Headless libghostty-vt terminal emulator for Nexus clients"
 license = "UNLICENSED"
+repository = "https://github.com/nottherealsanta/nexus-vt"
 publish = false
 build = "build.rs"
 
