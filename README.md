@@ -7,7 +7,8 @@ dependencies.
 
 `build.rs` resolves the static library from `GHOSTTY_VT_LIB`, the machine cache,
 or a pinned download. macOS and iOS download the official XCFramework; Linux and
-wasm download a Nexus prebuilt, with a pinned Zig 0.17 build as the fallback.
+wasm download a Nexus prebuilt, with a pinned Zig 0.17 build as the fallback. Android
+(`aarch64-linux-android`) is built with Zig and needs `ANDROID_NDK_HOME`.
 See the [Nexus development docs](https://github.com/nottherealsanta/nexus/blob/main/docs/development.md#libghostty-vt-nexus-vt)
 for the full lookup order and cache locations.
 

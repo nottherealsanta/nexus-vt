@@ -460,6 +460,8 @@ fn zig_target(target: &str) -> Result<&'static str, String> {
         "x86_64-unknown-linux-musl" => Ok("x86_64-linux-musl"),
         "aarch64-unknown-linux-gnu" => Ok("aarch64-linux-gnu"),
         "aarch64-unknown-linux-musl" => Ok("aarch64-linux-musl"),
+        // Ghostty finds bionic through `ANDROID_NDK_HOME`.
+        "aarch64-linux-android" => Ok("aarch64-linux-android"),
         "x86_64-pc-windows-msvc" => Ok("x86_64-windows-msvc"),
         "aarch64-pc-windows-msvc" => Ok("aarch64-windows-msvc"),
         // The browser build: the engine as wasm objects, linked into the page's module.
